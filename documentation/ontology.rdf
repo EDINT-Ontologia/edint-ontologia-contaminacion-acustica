@@ -33,6 +33,7 @@
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-14</terms:modified>
         <terms:publisher rdf:nodeID="genid6"/>
+        <terms:replaces rdf:resource="http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica"/>
         <terms:title xml:lang="en">EDINT Noise Pollution Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT de Contaminación Acústica</terms:title>
         <vann:preferredNamespacePrefix>edintacus</vann:preferredNamespacePrefix>

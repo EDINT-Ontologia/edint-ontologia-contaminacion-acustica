@@ -260,6 +260,9 @@
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid6"
   } ],
+  "http://purl.org/dc/terms/replaces" : [ {
+    "@id" : "http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica"
+  } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
     "@value" : "EDINT Noise Pollution Ontology"

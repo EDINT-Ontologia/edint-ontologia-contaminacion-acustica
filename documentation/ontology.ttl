@@ -25,6 +25,7 @@
                                                <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
                                                <http://purl.org/dc/terms/modified> "2026-09-14"^^xsd:date ;
                                                <http://purl.org/dc/terms/publisher> _:genid6 ;
+                                               <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica> ;
                                                <http://purl.org/dc/terms/title> "EDINT Noise Pollution Ontology"@en ,
                                                                                 "Ontología EDINT de Contaminación Acústica"@es ;
                                                <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintacus" ;

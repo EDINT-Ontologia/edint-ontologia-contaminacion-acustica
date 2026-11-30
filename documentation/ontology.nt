@@ -30,6 +30,7 @@ _:genid5 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/medio-ambiente/contaminacion-acustica> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/title> "EDINT Noise Pollution Ontology"@en .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/title> "Ontología EDINT de Contaminación Acústica"@es .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edintacus" .
