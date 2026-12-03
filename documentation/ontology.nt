@@ -1,10 +1,10 @@
 <https://edint.es/def/contaminacion-acustica> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/contaminacion-acustica/0.2.1> .
+<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/contaminacion-acustica/0.2.2> .
 <https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#imports> <https://edint.es/def/medio-ambiente#> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/abstract> "Esta ontología intenta proporcionar el vocabulario común para representar las principales entidades y datos de sensores y observaciones sobre contaminación acústica. Es una actualización de una <a href=\"https://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html\">versión previa</a> de la ontología, que adapta esa ontología para cubrir los requisitos del Espacio de Datos para las Infraestructuras Urbanas Inteligentes <a href=\"https://edint.es/\">(EDINT)</a>. También amplia la <a href=\"http://vocab.linkeddata.es/datosabiertos/def/medioambiente/\">ontología de medioambiente</a> para el caso de la contaminación acústica."@es .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/abstract> "This ontology aims to provide the commun vocabulary for representing the main entities and data for sensors and observations on noise pollution. It is an update of a <a href=\"https://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio/index-en.html\">previous version</a>, which adapts that ontology to comply with <a href=\"https://edint.es/\">(EDINT)</a> requirements. It also extends the <a href=\"http://vocab.linkeddata.es/datosabiertos/def/medioambiente/\">Environmental Sensors Ontology</a> for noise pollution. "@en .
-<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Noise Pollution Ontology. EDINT. Revision: v0.2.1."@en .
-<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Contaminación Acústica. EDINT. Revisión: v0.2.1."@es .
+<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Noise Pollution Ontology. EDINT. Revision: v0.2.2."@en .
+<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Contaminación Acústica. EDINT. Revisión: v0.2.2."@es .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/created> "2026-03-27"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -23,9 +23,9 @@ _:genid5 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "Oscar Corcho" .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/description> "A lightweight ontology extending the medioambiente EDIT Ontology to represent noise pollution, restricting their observations to the EDINT SKOS controlled vocabulary."@en .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/description> "Una ontología ligera que extiende la ontología EDINT de medioambiente para representar contaminación acústica, restringiendo sus mediciones al vocabulario controlado SKOS de EDINT."@es .
-<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/issued> "2026-09-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/modified> "2026-09-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/dc/terms/publisher> _:genid6 .
 _:genid6 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -37,8 +37,8 @@ _:genid6 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/contaminacion-acustica> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/contaminacion-acustica#" .
 <https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2000/01/rdf-schema#label> "Contaminación Acústica"@es .
 <https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2000/01/rdf-schema#label> "Noise Pollution"@en .
-<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-contaminacion-acustica/releases/tag/v0.2.0> .
-<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.1" .
+<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-contaminacion-acustica/releases/tag/v0.2.1> .
+<https://edint.es/def/contaminacion-acustica> <http://www.w3.org/2002/07/owl#versionInfo> "0.2.2" .
 <https://edint.es/def/contaminacion-acustica> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-contaminacion-acustica> .
 <https://edint.es/def/contaminacion-acustica> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/contaminacion-acustica> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .
